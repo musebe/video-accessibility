@@ -1,0 +1,71 @@
+{
+  "node": {
+    "401f5cee30687216305ef346a3b9fee0f9ef3ef5da": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Feugenemusebe%2FDesktop%2Fvideo-accessibility%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%22400a45c81aac65b433dbb1c2e88341561de9db46c3%22%2C%22exportedName%22%3A%22getAiChaptersAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401f5cee30687216305ef346a3b9fee0f9ef3ef5da%22%2C%22exportedName%22%3A%22getTranscriptAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22409050f2eac70750a3188b3e1c6f1834428b8c1762%22%2C%22exportedName%22%3A%22triggerTranscriptionAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260babc98a2ee6a02bfa593c778a82267645b39a1c0%22%2C%22exportedName%22%3A%22uploadVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d%22%2C%22exportedName%22%3A%22uploadChaptersVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "getTranscriptAction"
+    },
+    "409050f2eac70750a3188b3e1c6f1834428b8c1762": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Feugenemusebe%2FDesktop%2Fvideo-accessibility%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%22400a45c81aac65b433dbb1c2e88341561de9db46c3%22%2C%22exportedName%22%3A%22getAiChaptersAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401f5cee30687216305ef346a3b9fee0f9ef3ef5da%22%2C%22exportedName%22%3A%22getTranscriptAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22409050f2eac70750a3188b3e1c6f1834428b8c1762%22%2C%22exportedName%22%3A%22triggerTranscriptionAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260babc98a2ee6a02bfa593c778a82267645b39a1c0%22%2C%22exportedName%22%3A%22uploadVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d%22%2C%22exportedName%22%3A%22uploadChaptersVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "triggerTranscriptionAction"
+    },
+    "60babc98a2ee6a02bfa593c778a82267645b39a1c0": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Feugenemusebe%2FDesktop%2Fvideo-accessibility%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%22400a45c81aac65b433dbb1c2e88341561de9db46c3%22%2C%22exportedName%22%3A%22getAiChaptersAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401f5cee30687216305ef346a3b9fee0f9ef3ef5da%22%2C%22exportedName%22%3A%22getTranscriptAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22409050f2eac70750a3188b3e1c6f1834428b8c1762%22%2C%22exportedName%22%3A%22triggerTranscriptionAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260babc98a2ee6a02bfa593c778a82267645b39a1c0%22%2C%22exportedName%22%3A%22uploadVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d%22%2C%22exportedName%22%3A%22uploadChaptersVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "uploadVttAction"
+    },
+    "60ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Feugenemusebe%2FDesktop%2Fvideo-accessibility%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%22400a45c81aac65b433dbb1c2e88341561de9db46c3%22%2C%22exportedName%22%3A%22getAiChaptersAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401f5cee30687216305ef346a3b9fee0f9ef3ef5da%22%2C%22exportedName%22%3A%22getTranscriptAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22409050f2eac70750a3188b3e1c6f1834428b8c1762%22%2C%22exportedName%22%3A%22triggerTranscriptionAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260babc98a2ee6a02bfa593c778a82267645b39a1c0%22%2C%22exportedName%22%3A%22uploadVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d%22%2C%22exportedName%22%3A%22uploadChaptersVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "uploadChaptersVttAction"
+    },
+    "400a45c81aac65b433dbb1c2e88341561de9db46c3": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Feugenemusebe%2FDesktop%2Fvideo-accessibility%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%22400a45c81aac65b433dbb1c2e88341561de9db46c3%22%2C%22exportedName%22%3A%22getAiChaptersAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401f5cee30687216305ef346a3b9fee0f9ef3ef5da%22%2C%22exportedName%22%3A%22getTranscriptAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22409050f2eac70750a3188b3e1c6f1834428b8c1762%22%2C%22exportedName%22%3A%22triggerTranscriptionAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260babc98a2ee6a02bfa593c778a82267645b39a1c0%22%2C%22exportedName%22%3A%22uploadVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2260ee14f0ac682a0b81bc6866f2ce249f45ad7d2e6d%22%2C%22exportedName%22%3A%22uploadChaptersVttAction%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "getAiChaptersAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "MorY2Tf4MdFBZznSnpu+PVsossmbvNiqxDNPgfvgtg0="
+}

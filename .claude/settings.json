@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-cloudinary-react *)",
+      "Bash(npm create *)",
+      "Bash(mv /Users/eugenemusebe/Desktop/video-accessibility/video-accessibility/* /Users/eugenemusebe/Desktop/video-accessibility/)",
+      "Bash(mv /Users/eugenemusebe/Desktop/video-accessibility/video-accessibility/.* /Users/eugenemusebe/Desktop/video-accessibility/)",
+      "Bash(rmdir /Users/eugenemusebe/Desktop/video-accessibility/video-accessibility)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p /Users/eugenemusebe/Desktop/video-accessibility/src/cloudinary \\\\ *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(kill %1)",
+      "Bash(curl -s http://localhost:4200)",
+      "Bash(mkdir -p /Users/eugenemusebe/.claude/projects/-Users-eugenemusebe-Desktop-video-accessibility/memory)",
+      "Bash(curl -s \"https://172661584875442:WH3-1zgJwtaKkvmR6BIF9lRkEiQ@api.cloudinary.com/v1_1/demo-article-projects/resources/video?max_results=50\")",
+      "Bash(python3 -c ' *)"
+    ],
+    "additionalDirectories": [
+      "/Users/eugenemusebe/Desktop/video-accessibility/src",
+      "/Users/eugenemusebe/.claude/projects/-Users-eugenemusebe-Desktop-video-accessibility/memory"
+    ]
+  }
+}
